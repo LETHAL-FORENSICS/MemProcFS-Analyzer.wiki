@@ -10,7 +10,7 @@ Determine Program Execution / Interactions
 * Focus Count (Number of executions)
 * Focus Time (Total seconds focused)
 * Last Execution Date/Time
-* The User Assist key does not seem to be present on NT4, therefore this functionality was likely introduced in Windows 2000.
+* The UserAssist key does not seem to be present on NT4, therefore this functionality was likely introduced in Windows 2000.
 
 Note: The Focus Count and Focus Time is still unreliable.  
 
