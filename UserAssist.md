@@ -2,7 +2,7 @@
 Determine Program Execution / Interactions  
 
 * UserAssist is a method used to populate a user's start menu with frequently used applications.
-* Tracks when a Windows GUI application is launched (launched directly from the executable or from a Windows shortcut aka LNK file)
+* Tracks when a GUI application is launched (launched directly from the executable or from a Windows shortcut aka LNK file)
 * Everything executed from a command shell will NOT be tracked by UserAssist
 * Stored in the Windows Registry (in each users NTUSER.DAT registry file), all values are ROT-13 encoded
 * Artifact Location: NTUSER.DAT\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist
