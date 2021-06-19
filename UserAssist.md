@@ -15,10 +15,13 @@ Determine Program Execution / Interactions
 Note: The Focus Count and Focus Time is still unreliable.  
 
 ![Analyzing-UserAssist-Artifacts](https://github.com/evild3ad/MemProcFS-Analyzer/blob/464c5e4e916005243364ab3d19b2075a4ab573e1/Screenshots/Wiki/UserAssist/Analyzing-UserAssist-Artifacts.png)  
-**Fig 1:** Analyzing UserAssist Artifacts   
+**Fig 1:** Analyzing UserAssist Artifacts w/ RECmd ([EZTools](https://ericzimmerman.github.io/) by Eric Zimmerman)    
 
 ![UserAssist-Stats](https://github.com/evild3ad/MemProcFS-Analyzer/blob/d7b55a8a913e508274f6c1be1a5d02f4b0e051ed/Screenshots/Wiki/UserAssist/UserAssist-Stats.png)  
 **Fig 2:** UserAssist (Stats)  
+
+![UserAssist-PLugin](https://github.com/evild3ad/MemProcFS-Analyzer/blob/2e1dfeb56bd186f0443ef2ca07a8d9913c016d9f/Screenshots/Wiki/UserAssist/UserAssist-Plugin.png)  
+**Fig 3:** UserAssist (Plugin)  
 
 
 **Last updated: 2021-06-19**  
