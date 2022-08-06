@@ -14,7 +14,7 @@ Copy the **password** for the `elastic` user and the **enrollment token**.
 
 `[Info]  Starting Kibana ...`  
 
-Go to that specific Kibana link and enter the enrollment token, which is valid for 30 minutes.
+Click the generated link to open Kibana in your browser and enter the enrollment token, which is valid for 30 minutes.
 
 ![First-Start-Kibana](https://github.com/evild3ad/MemProcFS-Analyzer/blob/ea904f71e3d5b511a628e05d8beeb1440ef5b732/Screenshots/Wiki/Elasticsearch/Starting-Kibana.png)  
 **Fig 2:** Starting Kibana for the first time  
