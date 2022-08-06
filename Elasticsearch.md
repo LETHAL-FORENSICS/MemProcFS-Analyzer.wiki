@@ -22,7 +22,7 @@ Click the generated link to open Kibana in your browser and enter the enrollment
 ![Configure-Elastic](https://github.com/evild3ad/MemProcFS-Analyzer/blob/7d7f6e0b8c69b18b8abc99e4fb394ac5b4866069/Screenshots/Wiki/Elasticsearch/Configure-Elastic.png)  
 **Fig 3:** Configure Elastic to get started &#8594; Paste enrollment token from terminal and click on 'Configure Elastic'
 
-`[Info]  Importing JSON data to Elasticsearch []approx. 1-5 min ...`  
+`[Info]  Importing JSON data to Elasticsearch [approx. 1-5 min] ...`  
 
 ![ELK-Import](https://github.com/evild3ad/MemProcFS-Analyzer/blob/4f375d45c0f93047f5e94636e8f5f6ebb2d31c7d/Screenshots/Wiki/Elasticsearch/ELK-Import.png)  
 **Fig 4:** Please enter your Elastic credentials to start importing JSON data
