@@ -4,7 +4,8 @@ When starting Elasticsearch for the first time, security features are enabled an
 
 `[Info]  Starting Elasticsearch ...`  
 
-The password for the `elastic` user and the enrollment token for Kibana are output to your terminal. Check out the two minimized PowerShell windows.
+The password for the `elastic` user and the enrollment token for Kibana are output to your terminal.  
+Check out the two minimized PowerShell windows.
 
 Copy the **password** for the `elastic` user and the **enrollment token**.  
 
