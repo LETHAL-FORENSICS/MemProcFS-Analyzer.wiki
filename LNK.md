@@ -31,9 +31,9 @@ File | Description
   
   
 **# Links**  
-![https://github.com/ufrisk/MemProcFS/wiki/FS_Forensic_Ntfs](https://github.com/ufrisk/MemProcFS/wiki/FS_Forensic_Ntfs)  
-![https://github.com/AbdulRhmanAlfaifi/lnk_parser](https://github.com/AbdulRhmanAlfaifi/lnk_parser)  
-![https://u0041.co/blog/post/4](https://u0041.co/blog/post/4)  
-![https://www.sentinelone.com/labs/who-needs-macros-threat-actors-pivot-to-abusing-explorer-and-other-lolbins-via-windows-shortcuts/](https://www.sentinelone.com/labs/who-needs-macros-threat-actors-pivot-to-abusing-explorer-and-other-lolbins-via-windows-shortcuts/)  
+[https://github.com/ufrisk/MemProcFS/wiki/FS_Forensic_Ntfs](https://github.com/ufrisk/MemProcFS/wiki/FS_Forensic_Ntfs)  
+[https://github.com/AbdulRhmanAlfaifi/lnk_parser](https://github.com/AbdulRhmanAlfaifi/lnk_parser)  
+[https://u0041.co/blog/post/4](https://u0041.co/blog/post/4)  
+[https://www.sentinelone.com/labs/who-needs-macros-threat-actors-pivot-to-abusing-explorer-and-other-lolbins-via-windows-shortcuts/](https://www.sentinelone.com/labs/who-needs-macros-threat-actors-pivot-to-abusing-explorer-and-other-lolbins-via-windows-shortcuts/)  
 <br>
 **Last updated: 2022-09-06**
