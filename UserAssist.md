@@ -1,4 +1,4 @@
-**TL;DL**  
+**TL;DR**  
 Determine Program Execution / Interactions  
 
 * UserAssist is a method used to populate a user's start menu with frequently used applications.
