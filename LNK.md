@@ -5,7 +5,7 @@ LNK Files are Windows Shortcut Files that serve as a pointer to an application o
 **Fig 1:** Simply edit the "Main" at the the bottom of the PowerShell script and uncomment **LNK** and **LNK_Hunt**  
 <br>
 **Function LNK**  
-Step 1 - Scanning `forensic/ntfs` directory of MemProcFS for LNK Files w/ YARA.  
+Step 1 - Scanning `forensic/ntfs` directory for LNK Files w/ YARA.  
 Step 2 - Parsing LNK File Structure w/ lnk_parser  
 <br>
 `[Info]  Scanning for Windows Shortcut Files (LNK) w/ YARA [time-consuming task] ...`  
