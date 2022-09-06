@@ -22,12 +22,12 @@ Step 3 - Hunting for Malicious LNK Files
 File | Description
 -------- | -------- 
 .\LNK\LNK-Files.txt   | List of LNK-Files found in Physical Memory   
-.\LNK\lnk_parser\CSV\lnk_parser.csv   | Default CSV Outout   
+.\LNK\lnk_parser\CSV\lnk_parser.csv   | Default CSV Output  
 .\LNK\lnk_parser\CSV\lnk_parser-hunt.csv   | Custom CSV (for Hunting Malicious LNK Files)   
 .\LNK\lnk_parser\XLSX\lnk_parser.xlsx   | Default XLSX Output   
 .\LNK\lnk_parser\XLSX\lnk_parser-hunt.xlsx   | Custom XLSX (for Hunting Malicious LNK Files)   
 .\LNK\Hunt\CSV   | Detections as CSV Output   
-.\LNK\Hunt\XLSX   | Detection as Rules XLSX Output   
+.\LNK\Hunt\XLSX   | Detections as XLSX Output   
 <br>
   
 **# Links**  
