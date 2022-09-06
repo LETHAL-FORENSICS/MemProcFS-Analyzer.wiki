@@ -28,7 +28,7 @@ File | Description
 .\LNK\lnk_parser\XLSX\lnk_parser-hunt.xlsx   | Custom XLSX (for Hunting Malicious LNK Files)   
 .\LNK\Hunt\CSV   | Detections as CSV Output   
 .\LNK\Hunt\XLSX   | Detection as Rules XLSX Output   
-  
+<br>
   
 **# Links**  
 [https://github.com/ufrisk/MemProcFS/wiki/FS_Forensic_Ntfs](https://github.com/ufrisk/MemProcFS/wiki/FS_Forensic_Ntfs)  
