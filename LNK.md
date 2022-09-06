@@ -2,7 +2,7 @@
 LNK Files are Windows Shortcut Files that serve as a pointer to an application or file commonly found on a user’s desktop, or throughout a system and end with a .lnk extension. These files can be created by the user, or automatically by the Windows operating system. LNK Files are extensively used as a medium to deploy malware and/or establish persistence.  
 <br>
 ![Main](https://github.com/evild3ad/MemProcFS-Analyzer/blob/b06921603477a27ff562629b3f757cc67ddea98f/Screenshots/Wiki/LNK/Main.png)  
-**Fig 1:** Simply edit the "Main" at the the bottom of the PowerShell script and uncomment **LNK** and **LNK_Hunt**  
+**Fig 1:** Simply edit the "Main" at the the bottom of the script and uncomment **LNK** and **LNK_Hunt** to enable feature  
 <br>
 **Function LNK**  
 Step 1 - Scanning `forensic/ntfs` directory for LNK Files w/ YARA.  
@@ -26,8 +26,8 @@ File | Description
 .\LNK\lnk_parser\CSV\lnk_parser-hunt.csv   | Custom CSV (for Hunting Malicious LNK Files)   
 .\LNK\lnk_parser\XLSX\lnk_parser.xlsx   | Default XLSX Output   
 .\LNK\lnk_parser\XLSX\lnk_parser-hunt.xlsx   | Custom XLSX (for Hunting Malicious LNK Files)   
-.\LNK\Hunt\CSV   | Hunting Rules CSV Output   
-.\LNK\Hunt\XLSX   | Hunting Rules XLSX Output   
+.\LNK\Hunt\CSV   | Detections as CSV Output   
+.\LNK\Hunt\XLSX   | Detection as Rules XLSX Output   
   
   
 **# Links**  
