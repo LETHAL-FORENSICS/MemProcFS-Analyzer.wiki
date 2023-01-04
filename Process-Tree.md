@@ -41,7 +41,7 @@ Searching feature w/ 3 different modes:
 - **Extended:** Allows the use of [wildcards](https://learn.microsoft.com/de-de/powershell/module/microsoft.powershell.core/about/about_wildcards?view=powershell-7.3), like `*`, `?` and `[ ]`
 - **RegEx:** Regular Expression Syntax
 
-You can search `Everywhere` or filter specific property entries via `Filter` dropdown button. All search hits will be highlighted with yellow background color and the process tree will be auto-expanded to show your search hits including their child processes.
+You can search `Everywhere` or filter specific property entries via `Filter` dropdown menu. All search hits will be highlighted with yellow background color and the process tree will be auto-expanded to show your search hits including their child processes.
 
 # Enrichment
 ![image](https://github.com/evild3ad/MemProcFS-Analyzer/blob/5d13365a0da1dd76ed183dc8f0705ff91fc77f94/Screenshots/Wiki/ProcessTree/05.png)
