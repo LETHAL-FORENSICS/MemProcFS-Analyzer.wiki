@@ -3,7 +3,9 @@ The interactive process tree `Get-ProcessTree.ps1` shows you a hierarchical view
 
 # Process Tree
 ![image](https://github.com/evild3ad/MemProcFS-Analyzer/blob/5d13365a0da1dd76ed183dc8f0705ff91fc77f94/Screenshots/Wiki/ProcessTree/01.png)  
-**Fig 1:** Process Tree uses Process IDs (PID) and Parent Process IDs (PPID) to create an interactive tree. The root node of this tree is the System process with PID 4.
+**Fig 1:** Process Tree uses Process IDs (PID) and Parent Process IDs (PPID) to create an interactive tree.  
+
+The root node of this tree is the System process with PID 4.
 
 **Tip:** You can expand and collapse all tree view nodes pressing the +/- buttons in the top left corner.
 
