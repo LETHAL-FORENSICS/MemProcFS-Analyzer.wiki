@@ -1,5 +1,5 @@
 **TL;DR**  
-The interactive process tree `Get-ProcessTree.ps1` shows you a hierarchical view of what processes are running on the Windows system at the point of the memory snapshot. It ingests `proc.csv` created by MemProcFS-Analyzer, which itself is an enriched process list from MemProcFS. This advanced tree form is much more tangible than a simple process table, visualizing the relationships between all processes of your memory snapshot.
+The interactive process tree `Get-ProcessTree.ps1` shows you a hierarchical view of the processes running on the Windows system at the point of the memory snapshot. It ingests `proc.csv` created by MemProcFS-Analyzer, which itself is an enriched process list from MemProcFS. This advanced tree form is much more tangible than a simple process table, visualizing the relationships between all processes of your memory snapshot.
 
 # Process Tree
 ![image](https://github.com/evild3ad/MemProcFS-Analyzer/blob/5d13365a0da1dd76ed183dc8f0705ff91fc77f94/Screenshots/Wiki/ProcessTree/01.png)  
@@ -7,15 +7,15 @@ The interactive process tree `Get-ProcessTree.ps1` shows you a hierarchical view
 
 The root node of this tree is the System process with PID 4.
 
-**Tip:** You can expand and collapse all tree view nodes pressing the +/- buttons in the top left corner.
+**Tip:** You can expand and collapse all tree view nodes by pressing the +/- buttons in the top left corner.
 
 ## Orphan Processes
-Sometimes you will have processes where the parent process is not existing in the memory snapshot anymore. Process entries, whose Parent Process ID's does not match any existing PID, will be listed under the `Orphan Processes` node.
+Sometimes you will have processes where the parent process is not existing in the memory snapshot anymore. Process entries, whose Parent Process IDs does not match any existing PID, will be listed under the `Orphan Processes` node.
 
 ## Properties View
 You can view the properties of every process via two different methods:
 
-| Mouse Hover                                                                                                       | Double-Click                                                                                                |
+| Mouse Hover                                                                                                       | Double Click                                                                                                |
 |-----------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
 | ![image](https://github.com/evild3ad/MemProcFS-Analyzer/blob/5d13365a0da1dd76ed183dc8f0705ff91fc77f94/Screenshots/Wiki/ProcessTree/02.png) | ![image](https://github.com/evild3ad/MemProcFS-Analyzer/blob/5d13365a0da1dd76ed183dc8f0705ff91fc77f94/Screenshots/Wiki/ProcessTree/03.png) |
 | Hovering over an entry shows it's details via tooltip.                                                           | Double-Clicking an entry brings up the properties window. You can open multiple windows to compare them or use hotkeys to copy it's entries in a unified format.                                                                                         
@@ -41,7 +41,7 @@ Searching feature w/ 3 different modes:
 - **Extended:** Allows the use of [wildcards](https://learn.microsoft.com/de-de/powershell/module/microsoft.powershell.core/about/about_wildcards?view=powershell-7.3), like `*`, `?` and `[ ]`
 - **RegEx:** Regular Expression Syntax
 
-You can search `Everywhere` or filter specific property entries via `Filter` dropdown menu. All search hits will be highlighted with yellow background color and the process tree will be auto-expanded to show your search hits including their child processes.
+You can search `Everywhere` or filter specific property entries via `Filter` dropdown menu. All search hits will be highlighted with yellow background color. The process tree will be auto-expanded to show your search hits including their child processes.
 
 # Enrichment
 ![image](https://github.com/evild3ad/MemProcFS-Analyzer/blob/5d13365a0da1dd76ed183dc8f0705ff91fc77f94/Screenshots/Wiki/ProcessTree/05.png)
@@ -58,10 +58,12 @@ The root tag `Alert Messages` lists all these unusual occurrences all in one pla
 ![image](https://github.com/evild3ad/MemProcFS-Analyzer/blob/5d13365a0da1dd76ed183dc8f0705ff91fc77f94/Screenshots/Wiki/ProcessTree/06.png)
 
 # Manual Start (Offline Usage)
-Get-ProcessTree.ps1 is automatically launched by MemprocFS-Analyzer's workflow. If you would like to inspect the process tree afterwards, you can simply navigate to the script and launch it with following command:  
+Get-ProcessTree.ps1 is automatically launched by MemprocFS-Analyzer's workflow. If you would like to inspect the process tree afterwards, you can simply navigate to the script and launch it via the following command:  
 `cd <MemProcFS-Analyzer-Directory>\Scripts\Get-ProcessTree\`  
 `.\Get-ProcessTree.ps1 -CSVPath <path-to-proc.csv>`  
 
 **Tip:**  Check out `Get-Help .\Get-ProcessTree.ps1` for more options.  
+
+If you have known false-positives on your work environment that always appear in the alert messages, you can whitelist your exceptions via parameter, or add additional ones you deem suspicious for your environment. 
   
-**Last updated: 2023-01-04** 
+**Last updated: 2023-01-06** 
